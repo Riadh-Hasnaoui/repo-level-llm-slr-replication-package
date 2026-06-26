@@ -10,19 +10,22 @@ Systematic Literature Review and Design-Space Analysis**
 
 - `supplementary_classification_table.csv`  
   Complete study-level classification of the 130 primary studies according to
-  D1, D2, D3, D4, task category, pipeline class, memory granularity, temporal
-  consistency, and semantic/episodic memory category.
+  D1, D2, D3, D4, task category, functional pipeline class, memory granularity,
+  temporal consistency, and semantic/episodic memory category.
 
 - `supplementary_benchmark_mapping.csv`  
   Task-level mapping of evaluation benchmarks and datasets reported in the
   review.
 
+- `primary_studies_bibliography.bib`  
+  BibTeX entries for the 130 primary studies included in the review.
+
 - Excel workbooks  
   Workbooks used to generate the quantitative analyses, figures, and supporting
   findings reported in the article.
 
-- Figures  
-  Supplementary figures generated from the workbooks.
+- Supplementary figures  
+  Figures generated from the deposited workbooks.
 
 ## Purpose
 
