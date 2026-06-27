@@ -1,4 +1,5 @@
 # Repository-level LLM SLR workbooks and supplementary data
+[![DOI](https://zenodo.org/badge/1273780345.svg)](https://doi.org/10.5281/zenodo.20969210)
 
 This repository contains supplementary data supporting the systematic literature
 review titled:
