@@ -1,0 +1,131 @@
+CitationKey,System,group,A_D3,A_P
+AbeduKG2026,KG-QA,control-other,N1,P1
+AbeduRepoChat2025,RepoChat,control-other,N1,P1
+Abtahi2025,Abtahi et al.,control-boundary,N3,P2
+AhmedSemantic2024,ASAP,control-other,N1,P1
+AlorArtifactSync2026,ArtifactSync,family+P3,N4,P3
+AltmayerCoverUp2025,CoverUp,family+P3,N16,P3
+AntoniadesSearch2024,SWE-Search,family+P3,N14,P3
+Applis2025,USEagent,family+P3,N4,P3
+Athale2025,KG-CodeGen,control-other,N11,P1
+BairiCodePlan2024,CodePlan,control-boundary,N5,P2
+Batole2025,LOCALIZEAGENT,control-boundary,N6,P4
+Bi2024,COCOGEN,control-boundary,N3,P2
+Bouzenia2025,RepairAgent,family+P3,N4,P3
+ChenChatUniTest2024,ChatUniTest,control-boundary,N5,P2
+ChenCodeSearch2024,CodeSearch,control-other,N1,P1
+ChenLocAgent2025,LocAgent,family+P3,N4,P3
+ChenSWEExp2025,SWE-Exp,family+P3,N4,P3
+ChengDataflow2024,DRACO,control-other,N2,P1
+Deng2025,APIKB,control-boundary,N3,P2
+Dhulshette2025,HierSumm,control-other,N2,P1
+DilharaFusion2024,PyCraft,control-boundary,N5,P2
+DingCoCoMIC2024,CoCoMIC,control-other,N2,P1
+Fan2025,Fan et al.,control-other,N1,P1
+Fedorov2025,GRACG,control-other,N1,P1
+Feng2020,CodeBERT,control-other,N1,P1
+FengBugLoc2025,DEVLoRe,control-boundary,N5,P4
+FengCtoRust2026,DepTrans,control-boundary,N5,P2
+FruntkeDeps2025,FixDeps,family+P3,N4,P3
+Fuchss2025,LiSSA,control-other,N1,P1
+GaoRAG2024,RRG,control-other,N1,P1
+GoLSPRAG2025,LSPRAG,control-boundary,N5,P2
+GuRetrievalStudy2025,AllianceCoder,control-other,N6,P1
+GuSECRET2025,SECRET,control-other,N1,P1
+GuoFT2Ra2024,FT2Ra,control-boundary,N1,P2
+GuoGraphCodeBERT2021,GraphCodeBERT,control-other,N1,P1
+GuoLongCoder2023,LongCoder,control-other,N2,P1
+GuoUniXcoder2022,UniXcoder,control-other,N1,P1
+Hai2025,REPOEXEC,control-boundary,N5,P2
+He2025,CECoder,control-boundary,N3,P2
+HongMetaGPT2023,MetaGPT,control-boundary,N5,P2
+Hostnik2025,Hostnik et al.,control-other,N1,P1
+HuInline2026,InlineCoder,control-boundary,N7,P4
+Huang2025,EasyLink,control-other,N1,P1
+Ibrahimzada2025,AlphaTrans,control-boundary,N5,P2
+JiangAlignCoder2025,AlignCoder,control-boundary,N7,P4
+JiangCrossLingual2024,CrossLingualGraph,control-other,N1,P1
+JiangIssueGraph2025,COSIL,family+P3,N4,P3
+LeAnh2026,Hydra,control-other,N11,P1
+LiBolunIRCoCo2024,IRCoCo,control-other,N1,P1
+LiCOLA2025,COLA,control-other,N2,P1
+LiCodingAssistant2025,CONAN,control-other,N1,P1
+LiHyRACC2025,HyRACC,control-boundary,N7,P4
+LiIDE2024,IDECoder,control-boundary,N5,P2
+LiKTester2026,KTester,control-boundary,N5,P2
+LiMGS32025,MGS3,control-other,N1,P1
+LiSWEDebate2025,SWE-Debate,family+P3,N16,P3
+LiYueBugLoc2025,Kept,control-other,N2,P1
+LiangRepoGenix2024,RepoGenix,control-other,N2,P1
+LiangZeroShot2025,CodeBridge,control-other,N9,P1
+LiaoA3CodGen2024,A^3-CodGen,control-other,N7,P1
+LiuCodexGraph2025,CODEXGRAPH,family+P3,N4,P3
+LiuGraphCoder2024,GraphCoder,control-other,N11,P1
+LiuRepoScope2025,RepoScope,control-other,N11,P1
+LuReACC2022,ReACC,control-other,N1,P1
+LuoRPG2026,RPG,family+P3,N4,P3
+LuoRPGEncoder2026,RPG-Encoder,family+P3,N4,P3
+MaDeepSearch2025,RepoSearcher,family+P3,N4,P3
+MaLingma2025,LingmaAgent,family+P3,N14,P3
+MaSWEGPT2025,SWE-GPT,family+P3,N16,P3
+MakharevSumm2025,Makharev et al.,control-other,N1,P1
+Mohsenimofidi2026,ContextEng,family+P3,N4,P3
+NashidIssue2Test2026,Issue2Test,family only,N16,P2
+Nguyen2025,SpareCodeSearch,control-other,N8,P1
+Olewicki2026,RevMate,control-boundary,N7,P4
+Oskooei2025,MicroLoc,control-boundary,N15,P4
+OueslatiRefAgent2026,RefAgent,family+P3,N16,P3
+OuyangRepoGraph2025,RepoGraph,control-boundary,N5,P5
+PanCATCODER2025,CATCODER,control-other,N2,P1
+PanPrometheus2026,Prometheus,P3 only,N13,P3
+PanSAINT2025,SAINT,family+P3,N4,P3
+PanSWEGym2025,SWE-Gym,family+P3,N16,P3
+ParasaramFact2025,FactSelect,control-other,N12,P1
+ParasaramRete2023,RETE,control-boundary,N2,P2
+PhanRepoHyper2025,REPOHYPER,control-other,N13,P1
+QinAgentFL2025,AGENTFL,family+P3,N16,P3
+QinFaultLoc2025,CosFL,family+P3,N16,P3
+Rahman2025,Rahman et al.,control-other,N2,P1
+RuanSpecRover2025,SpecRover,family+P3,N4,P3
+Sedov2025,Sedov et al.,control-other,N7,P1
+Shen2025,Shen et al.,control-other,N9,P1
+ShiLongCodeZip2025,LongCodeZip,control-other,N15,P1
+Shrivastava2023,RLPG,control-other,N1,P1
+Sohrabizadeh2025,Nemotron-CORTEXA,family+P3,N4,P3
+TanMultiRAG2025,ProCC,control-other,N10,P1
+TaoCGM2025,CGM,control-boundary,N13,P4
+TianEnsemble2026,EnAgent,family+P3,N4,P3
+TuTrace2025,TRACE,family+P3,N4,P3
+WangAutoComplete2025,ToolGen,control-boundary,N3,P2
+WangCodeMEM2026,CODEMEM,P3 only,N5,P3
+WangDivideConquer2025,Divide-Conquer,control-boundary,N17,P4
+WangGRACE2025,GRACE,control-other,N9,P1
+WangOpenHands2025,OPENHANDS,family+P3,N4,P3
+WangRAGvsFT2025,RAGvsFT,control-other,N11,P1
+WangRAPGen2023,RAP-Gen,control-other,N1,P1
+WangRLCoder2025,RLCoder,control-other,N10,P1
+WangSWEPruner2026,SWE-Pruner,family+P3,N4,P3
+WeiSWERL2025,SWE-RL,control-boundary,N17,P4
+WuRepoformer2024,Repoformer,control-other,N10,P1
+XiaDemystify2025,Agentless,control-boundary,N18,P4
+XieHybridGym2026,HYBRID-GYM,family+P3,N4,P3
+XuCoSrch2025,CoSrch,control-other,N1,P1
+YanImpact2024,Athena,control-other,N1,P1
+YangAskGraph2025,AskGraph,control-other,N1,P1
+YangEmpiricalRAG2025,EmpiricalRAG,control-other,N1,P1
+YangSWEAgent2024,SWE-agent,family+P3,N4,P3
+YangWeChat2025,WeChatRAG,control-other,N9,P1
+YuOrcaLoca2025,OrcaLoca,family+P3,N16,P3
+Yusuf2025,Yusuf et al.,control-other,N1,P1
+ZanCodeS2025,CodeS,control-boundary,N6,P4
+ZhangAutoCodeRover2024,AutoCodeRover,family+P3,N4,P3
+ZhangCITYWALK2025,CITYWALK,family only,N16,P4
+ZhangCodeAgent2024,CODEAGENT,family+P3,N16,P3
+ZhangCodeRAG2025,CodeRAG,control-other,N11,P1
+ZhangHCP2025,HCP,control-other,N2,P1
+ZhangMerge2022,Gmerge,control-other,N13,P1
+ZhangPATCH2025,PATCH,control-boundary,N11,P4
+ZhangRefTest2025,RefTest,control-boundary,N5,P2
+ZhangRepoCoder2023,RepoCoder,control-boundary,N3,P2
+ZhangScalableTrans2025,Oxidizer,control-boundary,N5,P2
+ZhaoFastCoder2025,FASTCODER,control-boundary,N10,P2

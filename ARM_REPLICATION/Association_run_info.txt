@@ -1,0 +1,5 @@
+python   3.14.4
+pandas   2.3.3
+mlxtend  0.23.1
+input    studies.csv sha256=025959171134e0ef0961929bf5be7f9bacec869f7cb1b3db9b135de96a73eb7b
+min_count=5 min_confidence=0.7 min_lift>1.2

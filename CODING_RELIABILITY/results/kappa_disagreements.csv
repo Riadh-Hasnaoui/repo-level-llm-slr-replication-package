@@ -1,0 +1,7 @@
+dimension,CitationKey,System,coder_A,coder_B,adjudicated_label,note
+D1_substrate,ChenLocAgent2025,LocAgent,L6,L1,L6,
+D1_substrate,LiuCodexGraph2025,CODEXGRAPH,L6,L1,L6,
+D3_navigation,Olewicki2026,RevMate,N7,N1,N7,
+P_pipeline,Athale2025,KG-CodeGen,P1,P4,P1,
+P_pipeline,GuoFT2Ra2024,FT2Ra,P2,P1,P2,
+P_pipeline,LiHyRACC2025,HyRACC,P4,P1,P4,

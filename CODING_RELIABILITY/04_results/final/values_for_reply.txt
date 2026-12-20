@@ -1,0 +1,24 @@
+Values for the placeholders of 05_reviewer_response/ (pre-adjudication)
+K_D3 = 1.000
+CI_D3 = [1.000, 1.000]
+RAW_D3 = 100.0% (37/37)
+AC1_D3 = 1.000
+K_P = 1.000
+CI_P = [1.000, 1.000]
+RAW_P = 100.0% (37/37)
+AC1_P = 1.000
+CONTROL_RAW_D3 = 98.9% (92/93)
+CONTROL_RAW_P = 96.8% (90/93)
+N_FAMILY = 35
+N_BLIND_P3 = 33
+N_CONTESTED = 37
+FAMILY_NOT_P3_BY_B = Issue2Test (A:P2 B:P2); CITYWALK (A:P4 B:P4)
+DIVERGENT_BY_A = Issue2Test (A N16/P2, B N16/P2); Prometheus (A N13/P3, B N13/P3); CODEMEM (A N5/P3, B N5/P3); CITYWALK (A N16/P4, B N16/P4)
+N_CONTROLS = 93
+N_FP = 0
+FP_UPPER95 = 4.0%
+FP_STUDIES = none
+N4_CONF_A = 22/22
+N4_CONF_B = 22/22
+N_DIS_D3 = 0
+N_DIS_P = 0

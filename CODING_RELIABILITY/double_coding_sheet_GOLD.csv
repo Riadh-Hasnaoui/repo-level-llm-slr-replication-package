@@ -1,0 +1,31 @@
+n,System,CitationKey,D1_substrate,D3_navigation,P_pipeline
+1,CodeBridge,LiangZeroShot2025,L7,N9,P1
+2,SWE-agent,YangSWEAgent2024,L14,N4,P3
+3,LocAgent,ChenLocAgent2025,L6,N4,P3
+4,RevMate,Olewicki2026,L7,N7,P4
+5,AskGraph,YangAskGraph2025,L2,N1,P1
+6,CODEXGRAPH,LiuCodexGraph2025,L6,N4,P3
+7,RLPG,Shrivastava2023,L1,N1,P1
+8,TRACE,TuTrace2025,L6,N4,P3
+9,Makharev et al.,MakharevSumm2025,L8,N1,P1
+10,KG-CodeGen,Athale2025,L8,N11,P1
+11,RETE,ParasaramRete2023,L6,N2,P2
+12,AutoCodeRover,ZhangAutoCodeRover2024,L12,N4,P3
+13,AlignCoder,JiangAlignCoder2025,L6,N7,P4
+14,RLCoder,WangRLCoder2025,L6,N10,P1
+15,FT2Ra,GuoFT2Ra2024,L1,N1,P2
+16,Prometheus,PanPrometheus2026,L6,N13,P3
+17,SWE-Exp,ChenSWEExp2025,L10,N4,P3
+18,RepoGenix,LiangRepoGenix2024,L6,N2,P1
+19,Rahman et al.,Rahman2025,L1,N2,P1
+20,HyRACC,LiHyRACC2025,L1,N7,P4
+21,FactSelect,ParasaramFact2025,L9,N12,P1
+22,Divide-Conquer,WangDivideConquer2025,L1,N17,P4
+23,CrossLingualGraph,JiangCrossLingual2024,L6,N1,P1
+24,EnAgent,TianEnsemble2026,L12,N4,P3
+25,RepairAgent,Bouzenia2025,L10,N4,P3
+26,RPG-Encoder,LuoRPGEncoder2026,L8,N4,P3
+27,RepoSearcher,MaDeepSearch2025,L6,N4,P3
+28,CoCoMIC,DingCoCoMIC2024,L1,N2,P1
+29,SpecRover,RuanSpecRover2025,L10,N4,P3
+30,MGS3,LiMGS32025,L1,N1,P1

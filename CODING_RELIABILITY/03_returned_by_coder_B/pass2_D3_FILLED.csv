@@ -1,0 +1,131 @@
+n,System,CitationKey,StudyFile,Coder,D3_navigation,Notes
+1,USEagent,Applis2025,Unified Software Engineering Agent as AI Software Engineer,Amal Tarifa,N4,Agent chooses repository actions from current state observations.
+2,COLA,LiCOLA2025,Aligning LLMs to Fully Utilize the Cross-file Context in Repository-level Code Completion,Amal Tarifa,N2,Structural cross-file context follows fixed contrastive retrieval rules.
+3,CECoder,He2025,CECoder: Fine-Grained Code Element Retrieval for Repository-Level Code Generation,Amal Tarifa,N3,Draft code parsed into invocation blocks triggers fine-grained re-retrieval.
+4,FixDeps,FruntkeDeps2025,Automatically Fixing Dependency Breaking Changes,Amal Tarifa,N4,Agent selects dependency-repair tools based on reasoning and observations.
+5,CodeSearch,ChenCodeSearch2024,Code Search Is All You Need? Improving Code Suggestions with Code Search,Amal Tarifa,N1,Top-k semantic code search retrieves a ranked list once.
+6,Sedov et al.,Sedov2025,On the Importance of Context Filtering in Retrieval-Augmented Code Completion,Amal Tarifa,N7,Lightweight LLM task description appended to query chunks for retrieval.
+7,IDECoder,LiIDE2024,Enhancing LLM-Based Coding Tools through Native Integration of IDE-Derived Static Context,Amal Tarifa,N5,IDE static context combined with validation-gated re-retrieval.
+8,Kept,LiYueBugLoc2025,A Knowledge Enhanced Large Language Model for Bug Localization,Amal Tarifa,N2,Deterministic context selection over structural neighbors.
+9,ASAP,AhmedSemantic2024,Automatic Semantic Augmentation of Language Model Prompts (for Code Summarization),Amal Tarifa,N1,Single semantic retrieval pass selects context once from the initial query.
+10,HierSumm,Dhulshette2025,Hierarchical Repository-Level Code Summarization for Business Applications Using Local LLMs,Amal Tarifa,N2,Bottom-up hierarchical summarization traversal.
+11,CATCODER,PanCATCODER2025,CATCODER: Repository-Level Code Generation with Relevant Code and Type Context,Amal Tarifa,N2,Deterministic candidate generation and selection over fixed structure.
+12,Shen et al.,Shen2025,Repository-Level Code Completion with Adaptive Segmentation and Fused Retrieval,Amal Tarifa,N9,Weighted fusion of BM25 textual and functional similarity scores.
+13,CODEXGRAPH,LiuCodexGraph2025,CodexGraph: Bridging Large Language Models and Code Repositories via Code Graph Databases,Amal Tarifa,N4,LLM issues graph queries over multiple rounds.
+14,PATCH,ZhangPATCH2025,PATCH: Empowering Large Language Model with Programmer-Intent Guidance and Collaborative-Behavior Simulation for Automatic Bug Fixing,Amal Tarifa,N11,AST/data-flow dependency extraction plus BM25 similar-fix retrieval.
+15,SECRET,GuSECRET2025,SECRET: Towards Scalable and Efficient Code Retrieval via Segmented Deep Hashing,Amal Tarifa,N1,One-shot structured retrieval then generation.
+16,CodePlan,BairiCodePlan2024,CodePlan: Repository-Level Coding using LLMs and Planning,Amal Tarifa,N5,Fixed plan stages with validation feedback driving prescribed retries.
+17,RETE,ParasaramRete2023,Rete: Learning Namespace Representation for Program Repair,Amal Tarifa,N2,System-controlled generate-and-validate repair loop.
+18,GRACG,Fedorov2025,GRACG: Graph Retrieval Augmented Code Generation,Amal Tarifa,N1,One-shot graph-enriched retrieval then answer.
+19,LongCodeZip,ShiLongCodeZip2025,LongCodeZip: Compress Long Context for Code Language Models,Amal Tarifa,N15,Coarse function-level ranking then fine block-level hierarchical compression.
+20,AutoCodeRover,ZhangAutoCodeRover2024,AutoCodeRover: Autonomous Program Improvement,Amal Tarifa,N4,LLM directs iterative code search and repair actions.
+21,SWE-agent,YangSWEAgent2024,SWE-Agent: Agent-Computer Interfaces Enable Automated Software Engineering,Amal Tarifa,N4,LLM selects tools in an observe-reason-act loop.
+22,AGENTFL,QinAgentFL2025,AgentFL: Scaling LLM-based Fault Localization to Project-Level Context,Amal Tarifa,N16,Agent plans fault-localization actions with structural pruning and feedback.
+23,MetaGPT,HongMetaGPT2023,MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework,Amal Tarifa,N5,SOP/role rules structure the flow; execution feedback advances fixed stages.
+24,COCOGEN,Bi2024,Iterative Refinement of Project-Level Code Context for Precise Code Generation with Compiler Feedback,Amal Tarifa,N3,Compile → identify context errors → retrieve related context → repeat.
+25,FASTCODER,ZhaoFastCoder2025,FastCoder: Accelerating Repository-level Code Generation via Efficient Retrieval and Verification,Amal Tarifa,N10,Skip tokens and missing-result tables adapt when retrieval fires.
+26,CodeS,ZanCodeS2025,CodeS: Natural Language to Code Repository via Multi-Layer Sketch,Amal Tarifa,N6,RepoSketcher → FileSketcher → SketchFiller; earlier sketches constrain later retrieval.
+27,Athena,YanImpact2024,Enhancing Code Understanding for Impact Analysis by Combining Transformers and Program Dependence Graphs,Amal Tarifa,N1,One-shot impact-analysis retrieval then answer; online path is single-pass.
+28,RepoScope,LiuRepoScope2025,RepoScope: Leveraging Call Chain-Aware Multi-View Context for Repository-Level Code Generation,Amal Tarifa,N11,Structural DFS/call chains plus embedding-similar fragment scores.
+29,REPOEXEC,Hai2025,On the Impacts of Contexts on Repository-Level Code Generation,Amal Tarifa,N5,Fixed retrieval-to-execution path; failures re-enter system-controlled retry.
+30,KG-CodeGen,Athale2025,Knowledge Graph Based Repository-Level Code Generation,Amal Tarifa,N11,"Prescribed search, graph expansion, reranking, and generation stages."
+31,A^3-CodGen,LiaoA3CodGen2024,"$A^3$-CodGen: A Repository-Level Code Generation Framework for Code Reuse with Local-Aware, Global-Aware, and Third-Party-Library-Aware",Amal Tarifa,N7,What-if code from requirements seeds a second similarity retrieval stage.
+32,MicroLoc,Oskooei2025,Natural Language Summarization Enables Multi-Repository Bug Localization by LLMs in Microservice Architectures,Amal Tarifa,N15,Two-phase: select repository then top-down directory → file search.
+33,REPOHYPER,PhanRepoHyper2025,RepoHyper: Search-Expand-Refine on Semantic Graphs for Repository-Level Code Completion,Amal Tarifa,N13,"kNN anchor search, BFS/pattern expansion, Link Predictor refines nodes."
+34,DRACO,ChengDataflow2024,Dataflow-Guided Retrieval Augmentation for Repository-Level Code Completion,Amal Tarifa,N2,Dataflow-guided selection follows predefined structural edges.
+35,Divide-Conquer,WangDivideConquer2025,Divide-and-Conquer: Automating Code Revisions via Localization-and-Revision,Amal Tarifa,N17,Explicit localizer then reviser pipeline.
+36,RevMate,Olewicki2026,Impact of an LLM-based Review Assistant in Practice: A Mixed Open-/Closed-source Case Study,Amal Tarifa,N1,"Prescribed summary, query enhancement, retrieval, and review stages."
+37,CodeBERT,Feng2020,CodeBERT: A Pre-Trained Model for Programming and Natural Languages,Amal Tarifa,N1,CodeBERT uses the current code prefix / single encoding as context; no re-query.
+38,ProCC,TanMultiRAG2025,Prompt-Based Code Completion via Multi-Retrieval Augmented Generation,Amal Tarifa,N10,Contextual bandit (LinUCB) selects among retrieval perspectives.
+39,ArtifactSync,AlorArtifactSync2026,ArtifactSync: Automated Repository Synchronization through Hierarchical Change Impact Analysis,Amal Tarifa,N4,Agent chooses artifact-sync actions from current observations.
+40,HYBRID-GYM,XieHybridGym2026,Hybrid-Gym: Training Coding Agents to Generalize Across Tasks,Amal Tarifa,N4,Agent selects environment/repository actions during rollouts.
+41,GraphCoder,LiuGraphCoder2024,GraphCoder: Enhancing Repository-Level Code Completion via Coarse-to-fine Retrieval Based on Code Context Graph,Amal Tarifa,N11,Sequence similarity then subgraph edit distance over CCG dependencies.
+42,ContextEng,Mohsenimofidi2026,Context Engineering for AI Agents in Open-Source Software,Amal Tarifa,N4,Agent decides which context-building action to take next.
+43,CosFL,QinFaultLoc2025,Fault Localization from the Semantic Code Search Perspective,Amal Tarifa,N16,Agent chooses localization actions; rule-based pruning and feedback refine candidates.
+44,SWE-Debate,LiSWEDebate2025,SWE-Debate: Competitive Multi-Agent Debate for Software Issue Resolution,Amal Tarifa,N16,Multi-agent debate with rule-based checks and iterative critique feedback.
+45,AllianceCoder,GuRetrievalStudy2025,What to Retrieve for Effective Retrieval-Augmented Code Generation? An Empirical Study and Beyond,Amal Tarifa,N6,Implementation steps planned first; APIs retrieved per planned descriptions.
+46,KTester,LiKTester2026,Knowledge Matters: Injecting Project and Testing Knowledge into LLM-based Unit Test Generation,Amal Tarifa,N5,Structural test scaffolding with failure-triggered fixed retries.
+47,CODEMEM,WangCodeMEM2026,CodeMEM: AST-Guided Adaptive Memory for Repository-Level Iterative Code Generation,Amal Tarifa,N5,Memory-conflict and tool feedback update context in a hybrid loop.
+48,RPG,LuoRPG2026,RPG: A Repository Planning Graph for Unified and Scalable Codebase Generation,Amal Tarifa,N4,Agent performs graph-guided path search with chosen expansions.
+49,SpecRover,RuanSpecRover2025,SpecRover: Code Intent Extraction via LLMs,Amal Tarifa,N4,Agent iteratively retrieves specifications and reviews patches.
+50,EmpiricalRAG,YangEmpiricalRAG2025,An Empirical Study of Retrieval-Augmented Code Generation: Challenges and Opportunities,Amal Tarifa,N1,One-shot RAG configuration: single retrieval then response.
+51,SWE-Pruner,WangSWEPruner2026,SWE-Pruner: Self-Adaptive Context Pruning for Coding Agents,Amal Tarifa,N4,Agent selects and filters trajectories from observations.
+52,InlineCoder,HuInline2026,In Line with Context: Repository-Level Code Generation via Context Inlining,Amal Tarifa,N7,Draft implementation AST/API calls form the downstream retrieval query.
+53,OrcaLoca,YuOrcaLoca2025,OrcaLoca: An LLM Agent Framework for Software Issue Localization,Amal Tarifa,N16,Agent selects localization tools; hierarchical rules and feedback refine results.
+54,CoverUp,AltmayerCoverUp2025,CoverUp: Effective High Coverage Test Generation for Python,Amal Tarifa,N16,Agent-driven tests plus structural and execution feedback update context.
+55,CrossLingualGraph,JiangCrossLingual2024,Enhancing Code Generation Through Retrieval of Cross-Lingual Semantic Graphs,Amal Tarifa,N1,One-shot vector retrieval followed by generation.
+56,Nemotron-CORTEXA,Sohrabizadeh2025,Nemotron-CORTEXA: Enhancing LLM Agents for Software Engineering Tasks via Improved Localization and Solution Diversity,Amal Tarifa,N4,Agent chooses multi-step coding actions from tool outputs.
+57,Repoformer,WuRepoformer2024,Repoformer: Selective Retrieval for Repository-Level Code Completion,Amal Tarifa,N10,LM self-triggers or abstains from cross-file retrieval via special tokens.
+58,EasyLink,Huang2025,Back to the Basics: Rethinking Issue-Commit Linking with LLM-Assisted Retrieval,Amal Tarifa,N1,Single linking/retrieval decision selects context in one pass.
+59,SWE-RL,WeiSWERL2025,SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution,Amal Tarifa,N17,File-level localization then repair generation; localization precedes editing.
+60,FT2Ra,GuoFT2Ra2024,FT2Ra: A Fine-Tuning-Inspired Approach to Retrieval-Augmented Code Completion,Amal Tarifa,N1,Retrieval set is fixed; later logit recalibration is not new navigation.
+61,Oxidizer,ZhangScalableTrans2025,"Scalable, Validated Code Translation of Entire Projects using Large Language Models",Amal Tarifa,N5,Compiler/static-analysis diagnostics drive system-controlled repair iterations.
+62,RefAgent,OueslatiRefAgent2026,RefAgent: A Multi-agent LLM-based Framework for Automatic Software Refactoring,Amal Tarifa,N16,Agent retrieves/revises patches with structural constraints and reviewer feedback.
+63,ReACC,LuReACC2022,ReACC: A Retrieval-Augmented Code Completion Framework,Amal Tarifa,N1,Retrieve → augment → generate once; no second retrieval.
+64,MGS3,LiMGS32025,MGS3: A Multi-Granularity Self-Supervised Code Search Framework,Amal Tarifa,N1,Offline embeddings and one-shot query retrieval.
+65,LocAgent,ChenLocAgent2025,LocAgent: Graph-Guided LLM Agents for Code Localization,Amal Tarifa,N4,Agent-controlled graph/tool exploration.
+66,CodeBridge,LiangZeroShot2025,Zero-Shot Cross-Domain Code Search without Fine-Tuning,Amal Tarifa,N9,Fused retrieval followed by one fixed generation step.
+67,APIKB,Deng2025,Enhancing Project-Specific Code Completion by Inferring Internal API Information,Amal Tarifa,N3,Draft from initial retrieval triggers further API and similar-code retrieval.
+68,RepoSearcher,MaDeepSearch2025,Tool-Integrated Reinforcement Learning for Repo Deep Search,Amal Tarifa,N4,Think-tool-context exploration driven by the LLM.
+69,ChatUniTest,ChenChatUniTest2024,ChatUniTest: A Framework for LLM-Based Test Generation,Amal Tarifa,N5,Test/compile feedback re-triggers retrieval within a fixed workflow.
+70,CITYWALK,ZhangCITYWALK2025,CITYWALK: Enhancing LLM-Based C++ Unit Test Generation via Project-Dependency Awareness and Language-Specific Knowledge,Amal Tarifa,N16,Fixed understand→generate→refine stages with agentic and reactive components.
+71,RepoCoder,ZhangRepoCoder2023,RepoCoder: Repository-Level Code Completion Through Iterative Retrieval and Generation,Amal Tarifa,N3,Previous model prediction constructs the next retrieval query.
+72,RepairAgent,Bouzenia2025,"RepairAgent: An Autonomous, LLM-Based Agent for Program Repair",Amal Tarifa,N4,Autonomous tool selection with accumulated repair history.
+73,Issue2Test,NashidIssue2Test2026,Issue2Test: Generating Reproducing Test Cases from Issue Reports,Amal Tarifa,N16,Prescribed issue-to-test stages with proactive generation and validation feedback.
+74,AlphaTrans,Ibrahimzada2025,AlphaTrans: A Neuro-Symbolic Compositional Approach for Repository-Level Code Translation and Validation,Amal Tarifa,N5,Structural translation stages plus validation diagnostics re-enter fixed repair.
+75,CONAN,LiCodingAssistant2025,Building a Coding Assistant via the Retrieval-Augmented Language Model,Amal Tarifa,N1,Single retrieve-then-generate path; results passed downstream unchanged.
+76,CoCoMIC,DingCoCoMIC2024,CoCoMIC: Code Completion by Jointly Modeling In-file and Cross-file Context,Amal Tarifa,N2,Fixed import-based two-hop graph traversal.
+77,RefTest,ZhangRefTest2025,Reference-Based Retrieval-Augmented Unit Test Generation,Amal Tarifa,N5,Patch validation failures trigger system-side refinement steps.
+78,HCP,ZhangHCP2025,Hierarchical Context Pruning: Optimizing Real-World Code Completion with Repository-Level Pretrained Code LLMs,Amal Tarifa,N2,Hierarchical compression/aggregation over fixed structure.
+79,PyCraft,DilharaFusion2024,Unprecedented Code Change Automation: The Fusion of LLMs and Transformation by Example,Amal Tarifa,N5,Fixed retrieval fusion plus validation feedback within prescribed stages.
+80,Hydra,LeAnh2026,Do Not Treat Code as Natural Language: Implications for Repository-Level Code Generation and Beyond,Amal Tarifa,N11,Dependency-aware import/tree traversal plus BM25 snippet retrieval.
+81,Makharev et al.,MakharevSumm2025,Code Summarization Beyond Function Level,Amal Tarifa,N1,Naive top-k retrieval and one-shot summarization.
+82,GraphCodeBERT,GuoGraphCodeBERT2021,GraphCodeBERT: Pre-training Code Representations with Data Flow,Amal Tarifa,N1,Single forward pass over graph-structured code context.
+83,DepTrans,FengCtoRust2026,Dependency-Guided Repository-Level C-to-Rust Translation with Reinforcement Alignment,Amal Tarifa,N5,Dependency/structure rules plus diagnostic-driven context updates.
+84,CodeRAG,ZhangCodeRAG2025,CodeRAG: Finding Relevant and Necessary Knowledge for Retrieval-Augmented Repository-Level Code Completion,Amal Tarifa,N11,"Sparse, dense, and dataflow-guided paths with BESTFIT reranking."
+85,SpareCodeSearch,Nguyen2025,SpareCodeSearch: Searching for Code Context When You Have No Spare GPU,Amal Tarifa,N8,Query Generator iterates query variations to Zoekt until a non-empty result (fallback).
+86,Hostnik et al.,Hostnik2025,Retrieval-Augmented Code Completion for Local Projects Using Large Language Models,Amal Tarifa,N1,Direct use of indexed artifacts in one retrieval decision.
+87,WeChatRAG,YangWeChat2025,A Deep Dive into Retrieval-Augmented Generation for Code Completion: Experience on WeChat,Amal Tarifa,N9,Combines BM25 and dense GTE-Qwen retrieval in one fused ranking.
+88,AlignCoder,JiangAlignCoder2025,AlignCoder: Aligning Retrieval with Target Intent for Repository-Level Code Completion,Amal Tarifa,N7,"Fixed coarse retrieval, enhancement, fine retrieval, and completion stages."
+89,CODEAGENT,ZhangCodeAgent2024,CodeAgent: Enhancing Code Generation with Tool-Integrated Agent Systems for Real-World Repo-level Coding Challenges,Amal Tarifa,N16,Agent selects tools/keywords while rules and diagnostics also guide context.
+90,LiSSA,Fuchss2025,LiSSA: Toward Generic Traceability Link Recovery Through Retrieval-Augmented Generation,Amal Tarifa,N1,Single retrieval-augmented generation from the initial query.
+91,LongCoder,GuoLongCoder2023,LongCoder: A Long-Range Pre-trained Language Model for Code Completion,Amal Tarifa,N2,Fixed long-range dependency traversal for context packing.
+92,TRACE,TuTrace2025,Trace: Test Repair via Agent-based Context Extraction with LLMs,Amal Tarifa,N4,Agent decides which context tool to invoke next.
+93,GRACE,WangGRACE2025,GRACE: Graph-Guided Repository-Aware Code Completion through Hierarchical Code Fusion,Amal Tarifa,N9,Merges semantic and structural graph-retrieval candidate sets with reranking.
+94,HyRACC,LiHyRACC2025,HyRACC: A Hybrid Retrieval-Augmented Framework for More Efficient Code Completion,Amal Tarifa,N7,Fixed two-index retrieval; no workflow feedback loop.
+95,RRG,GaoRAG2024,Preference-Guided Refactored Tuning for Retrieval Augmented Code Generation,Amal Tarifa,N1,"Single RAG cycle: one retrieval, one response."
+96,RAP-Gen,WangRAPGen2023,RAP-Gen: Retrieval-Augmented Patch Generation with CodeT5 for Automatic Program Repair,Amal Tarifa,N1,One retrieve-then-generate repair path from the issue query.
+97,COSIL,JiangIssueGraph2025,Issue Localization via LLM-Driven Iterative Code Graph Searching,Amal Tarifa,N4,Agent walks issue-code graphs with chosen tool actions.
+98,ToolGen,WangAutoComplete2025,Teaching Code LLMs to Use Autocompletion Tools in Repository-Level Code Generation,Amal Tarifa,N3,Emitted <COMP> token triggers the autocomplete tool during generation.
+99,CoSrch,XuCoSrch2025,CoSrch: Syntactic and Semantic Structure-Aware Code Representation for Effective Code Search,Amal Tarifa,N1,One-shot co-search retrieval issues a single query.
+100,SWE-Search,AntoniadesSearch2024,SWE-Search: Enhancing Software Agents with Monte Carlo Tree Search and Iterative Refinement,Amal Tarifa,N14,"MCTS with modified UCT; Action Agent gathers context, Value Agent scores states."
+101,SWE-Exp,ChenSWEExp2025,SWE-Exp: Experience-Driven Software Issue Resolution,Amal Tarifa,N4,Hierarchical agents navigate using trajectory history and MCTS.
+102,Prometheus,PanPrometheus2026,Prometheus: Towards Long-Horizon Codebase Navigation for Repository-Level Problem Solving,Amal Tarifa,N13,Agentic search-expand-refine over persistent working memory.
+103,Abtahi et al.,Abtahi2025,Augmenting Large Language Models with Static Code Analysis for Automated Code Quality Improvements,Amal Tarifa,N3,SonarQube re-scan of revised code feeds remaining issues into the next revision.
+104,Agentless,XiaDemystify2025,Demystifying LLM-Based Software Engineering Agents,Amal Tarifa,N18,Three fixed steps: files → classes/functions/vars → edit locations (non-agentic).
+105,SWE-Gym,PanSWEGym2025,Training Software Engineering Agents and Verifiers with SWE-Gym,Amal Tarifa,N16,Agent selects env actions; structural rules and reward feedback shape navigation.
+106,Gmerge,ZhangMerge2022,Using Pre-trained Language Models to Resolve Textual and Semantic Merge Conflicts,Amal Tarifa,N13,Compiler-error keywords seed search; local expansion then heuristic pruning.
+107,RLCoder,WangRLCoder2025,RLCoder: Reinforcement Learning for Repository-Level Code Completion,Amal Tarifa,N10,Single-round adaptive candidate selection.
+108,CGM,TaoCGM2025,Code Graph Model (CGM): A Graph-Integrated Large Language Model for Repository-Level Software Engineering Tasks,Amal Tarifa,N13,"Rewriter/Retriever search seeds, expand to connected subgraph, two-stage rerank."
+109,RepoGraph,OuyangRepoGraph2025,RepoGraph: Enhancing AI Software Engineering with Repository-level Code Graph,Amal Tarifa,N5,Deterministic procedural steps or agent tool use; diagnostics update context in host framework.
+110,RepoGenix,LiangRepoGenix2024,RepoGenix: Dual Context-Aided Repository-Level Code Completion with Language Models,Amal Tarifa,N2,Fixed graph/similarity retrieval and prompt construction.
+111,RAGvsFT,WangRAGvsFT2025,RAG or Fine-tuning? A Comparative Study on LCMs-based Code Completion in Industry,Amal Tarifa,N11,Similarity-based and dependency-based retrieval strategies combined.
+112,LSPRAG,GoLSPRAG2025,LSPRAG: LSP-Guided RAG for Language-Agnostic Real-Time Unit Test Generation,Amal Tarifa,N5,LSP diagnostics re-enter a fixed retrieve-then-prompt workflow.
+113,KG-QA,AbeduKG2026,Synergizing LLMs and Knowledge Graphs: A Novel Approach to Software Repository-Related Question Answering,Amal Tarifa,N1,One Text-to-KG query; result passed to generation without re-navigation.
+114,LOCALIZEAGENT,Batole2025,An LLM-Based Agent-Oriented Approach for Automated Code Design Issue Localization,Amal Tarifa,N6,Issue type determines which analysis summaries are retrieved by planned stages.
+115,SWE-GPT,MaSWEGPT2025,SWE-GPT: A Process-Centric Language Model for Automated Software Improvement,Amal Tarifa,N16,Agent edits/tests with prescribed constraints and execution feedback loops.
+116,RPG-Encoder,LuoRPGEncoder2026,Closing the Loop: Universal Repository Representation with RPG-Encoder,Amal Tarifa,N4,Agentic search-then-zoom over a dual-view graph.
+117,EnAgent,TianEnsemble2026,Agent-Based Ensemble Reasoning for Repository-Level Issue Resolution,Amal Tarifa,N4,Selector agent iteratively explores and verifies with tools.
+118,LingmaAgent,MaLingma2025,Alibaba LingmaAgent: Improving Automated Issue Resolution via Comprehensive Repository Exploration,Amal Tarifa,N14,"MCTS/UCT repository exploration with selection, expansion, simulation, backpropagation."
+119,IRCoCo,LiBolunIRCoCo2024,IRCoCo: Immediate Rewards-Guided Deep Reinforcement Learning for Code Completion,Amal Tarifa,N1,Single IR-fusion retrieval pass; scores merged once.
+120,RLPG,Shrivastava2023,Repository-Level Prompt Generation for Large Language Models of Code,Amal Tarifa,N1,Fixed proposal selection and prompt composition.
+121,Rahman et al.,Rahman2025,Relative Positioning Based Code Chunking Method for Rich Context Retrieval in Repository Level Code Completion Task,Amal Tarifa,N2,Deterministic chunk retrieval with adjacent-context expansion.
+122,RepoChat,AbeduRepoChat2025,RepoChat: An LLM-Powered Chatbot for GitHub Repository Question-Answering,Amal Tarifa,N1,One-shot conversational retrieval over repository chunks.
+123,OPENHANDS,WangOpenHands2025,OpenHands: An Open Platform for AI Software Developers as Generalist Agents,Amal Tarifa,N4,Agent edits files and runs shell commands autonomously.
+124,Fan et al.,Fan2025,Effective Hard Negative Mining for Contrastive Learning-Based Code Search,Amal Tarifa,N1,Fixed hierarchical retrieval executed once; no follow-up query.
+125,DEVLoRe,FengBugLoc2025,Integrating Various Software Artifacts for Better LLM-based Bug Localization and Program Repair,Amal Tarifa,N5,Fixed localization stages; static structure constrains later retrieval.
+126,AskGraph,YangAskGraph2025,AskGraph: A Dependency-Aware Code Assistant Powered by Code Graphs and LLM-Generated Cypher Queries,Amal Tarifa,N1,Single Text-to-Cypher retrieval and answer generation.
+127,FactSelect,ParasaramFact2025,The Fact Selection Problem in LLM-Based Program Repair,Amal Tarifa,N12,Statistical fact selection feeds one non-conversational prompt.
+128,SAINT,PanSAINT2025,SAINT: Service-level Integration Test Generation with Program Analysis and LLM-based Agents,Amal Tarifa,N4,Agent plans and executes repository actions in a multi-step loop.
+129,UniXcoder,GuoUniXcoder2022,UniXcoder: Unified Cross-Modal Pre-training for Code Representation,Amal Tarifa,N1,Single unified encoder pass selects context once.
+130,Yusuf et al.,Yusuf2025,Beyond More Context: How Granularity and Order Drive Code Completion Quality,Amal Tarifa,N1,Single retrieval pipeline; no feedback-driven re-retrieval.

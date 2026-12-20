@@ -1,0 +1,24 @@
+studies double-coded: 30
+
+D1 Information Substrate
+   raw agreement : 93.3%  (28/30)
+   Cohen's kappa : 0.918  (almost perfect)
+   disagreements :
+      ChenLocAgent2025: coder1=L6  coder2=L1
+      LiuCodexGraph2025: coder1=L6  coder2=L1
+
+D3 Context Navigation
+   raw agreement : 96.7%  (29/30)
+   Cohen's kappa : 0.958  (almost perfect)
+   disagreements :
+      Olewicki2026: coder1=N7  coder2=N1
+
+P Pipeline class
+   raw agreement : 90.0%  (27/30)
+   Cohen's kappa : 0.845  (almost perfect)
+   disagreements :
+      Athale2025: coder1=P1  coder2=P4
+      GuoFT2Ra2024: coder1=P2  coder2=P1
+      LiHyRACC2025: coder1=P4  coder2=P1
+
+Interpretation bands follow Landis & Koch (1977).

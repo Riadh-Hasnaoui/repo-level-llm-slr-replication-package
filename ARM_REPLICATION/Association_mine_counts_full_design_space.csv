@@ -1,0 +1,2 @@
+level,n_studies,n_frequent_itemsets,n_rules_conf_and_lift,n_rules_1_to_1,n_rules_1_to_1_involving_new_dims
+full_design_space,130,1166,2906,75,59

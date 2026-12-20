@@ -1,0 +1,15 @@
+subset,dimension,n,agree_n,raw_agreement_pct,kappa,ci95_low,ci95_high,gwet_ac1,band_point
+contested (37),D3,37,37,100.0,1.0,1.0,1.0,1.0,almost perfect
+contested (37),P,37,37,100.0,1.0,1.0,1.0,1.0,almost perfect
+family (A: N4/N14/N16),D3,35,35,100.0,1.0,1.0,1.0,1.0,almost perfect
+family (A: N4/N14/N16),P,35,35,100.0,1.0,1.0,1.0,1.0,almost perfect
+P3 (A),D3,35,35,100.0,1.0,1.0,1.0,1.0,almost perfect
+P3 (A),P,35,35,100.0,,,,,n/a
+controls (outside both lists),D3,93,92,98.9,0.987,0.96,1.0,0.989,almost perfect
+controls (outside both lists),P,93,90,96.8,0.94,0.865,1.0,0.961,almost perfect
+controls P2/P4/P5,D3,35,34,97.1,0.964,0.884,1.0,0.969,almost perfect
+controls P2/P4/P5,P,35,33,94.3,0.892,0.739,1.0,0.931,almost perfect
+controls P1,D3,58,58,100.0,1.0,1.0,1.0,1.0,almost perfect
+controls P1,P,58,57,98.3,0.0,0.0,0.0,0.982,slight
+all coded,D3,130,129,99.2,0.991,0.973,1.0,0.992,almost perfect
+all coded,P,130,127,97.7,0.966,0.922,1.0,0.972,almost perfect

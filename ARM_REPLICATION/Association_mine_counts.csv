@@ -1,0 +1,3 @@
+level,n_studies,n_frequent_itemsets,n_rules_confidence,n_rules_lift,n_rules_single_consequent,n_rules_1_to_1
+category,130,44,30,30,26,16
+family,130,47,23,23,22,6

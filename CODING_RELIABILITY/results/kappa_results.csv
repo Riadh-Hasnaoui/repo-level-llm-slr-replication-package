@@ -1,0 +1,4 @@
+dimension,n,agree_n,raw_agreement_pct,kappa,ci95_low,ci95_high,band_point,band_ci_lower,gwet_ac1,n_disagreements,boot,seed
+D1_substrate,30,28,93.3,0.918,0.786,1.0,almost perfect,substantial,0.926,2,5000,20260101
+D3_navigation,30,29,96.7,0.958,0.865,1.0,almost perfect,almost perfect,0.963,1,5000,20260101
+P_pipeline,30,27,90.0,0.845,0.654,1.0,almost perfect,substantial,0.873,3,5000,20260101

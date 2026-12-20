@@ -1,0 +1,9 @@
+metric,value
+N_studies,130
+n_items,18
+mean_kappa_18_items,0.650120
+mean_kappa_18_items_2dp,0.65
+band_kappa_E1_E4,0.825679
+band_kappa_E1_E4_2dp,0.83
+landis_koch_bands,almost perfect
+landis_koch_mean_18,substantial

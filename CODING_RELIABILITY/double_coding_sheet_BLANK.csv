@@ -1,0 +1,31 @@
+n,System,CitationKey,StudyFile,Coder,D1_substrate,D3_navigation,P_pipeline,Notes
+1,CodeBridge,LiangZeroShot2025,,Amal Tarifa,L7,N9,P1,Fused retrieval followed by one fixed generation step.
+2,SWE-agent,YangSWEAgent2024,,Amal Tarifa,L14,N4,P3,LLM selects tools in an observe-reason-act loop.
+3,LocAgent,ChenLocAgent2025,,Amal Tarifa,L1,N4,P3,Agent-controlled graph/tool exploration.
+4,RevMate,Olewicki2026,,Amal Tarifa,L7,N1,P4,"Prescribed summary, query enhancement, retrieval, and review stages."
+5,AskGraph,YangAskGraph2025,,Amal Tarifa,L2,N1,P1,Single Text-to-Cypher retrieval and answer generation.
+6,CODEXGRAPH,LiuCodexGraph2025,,Amal Tarifa,L1,N4,P3,LLM issues graph queries over multiple rounds.
+7,RLPG,Shrivastava2023,,Amal Tarifa,L1,N1,P1,Fixed proposal selection and prompt composition.
+8,TRACE,TuTrace2025,,Amal Tarifa,L6,N4,P3,Agent decides which context tool to invoke next.
+9,Makharev et al.,MakharevSumm2025,,Amal Tarifa,L8,N1,P1,Naive top-k retrieval and one-shot summarization.
+10,KG-CodeGen,Athale2025,,Amal Tarifa,L8,N11,P4,"Prescribed search, graph expansion, reranking, and generation stages."
+11,RETE,ParasaramRete2023,,Amal Tarifa,L6,N2,P2,System-controlled generate-and-validate repair loop.
+12,AutoCodeRover,ZhangAutoCodeRover2024,,Amal Tarifa,L12,N4,P3,LLM directs iterative code search and repair actions.
+13,AlignCoder,JiangAlignCoder2025,,Amal Tarifa,L6,N7,P4,"Fixed coarse retrieval, enhancement, fine retrieval, and completion stages."
+14,RLCoder,WangRLCoder2025,,Amal Tarifa,L6,N10,P1,Single-round adaptive candidate selection.
+15,FT2Ra,GuoFT2Ra2024,,Amal Tarifa,L1,N1,P1,Retrieval set is fixed
+16,Prometheus,PanPrometheus2026,,Amal Tarifa,L6,N13,P3,Agentic search-expand-refine over persistent working memory.
+17,SWE-Exp,ChenSWEExp2025,,Amal Tarifa,L10,N4,P3,Hierarchical agents navigate using trajectory history and MCTS.
+18,RepoGenix,LiangRepoGenix2024,,Amal Tarifa,L6,N2,P1,Fixed graph/similarity retrieval and prompt construction.
+19,Rahman et al.,Rahman2025,,Amal Tarifa,L1,N2,P1,Deterministic chunk retrieval with adjacent-context expansion.
+20,HyRACC,LiHyRACC2025,,Amal Tarifa,L1,N7,P1,Fixed two-index retrieval
+21,FactSelect,ParasaramFact2025,,Amal Tarifa,L9,N12,P1,Statistical fact selection feeds one non-conversational prompt.
+22,Divide-Conquer,WangDivideConquer2025,,Amal Tarifa,L1,N17,P4,Explicit localizer then reviser pipeline.
+23,CrossLingualGraph,JiangCrossLingual2024,,Amal Tarifa,L6,N1,P1,One-shot vector retrieval followed by generation.
+24,EnAgent,TianEnsemble2026,,Amal Tarifa,L12,N4,P3,Selector agent iteratively explores and verifies with tools.
+25,RepairAgent,Bouzenia2025,,Amal Tarifa,L10,N4,P3,Autonomous tool selection with accumulated repair history.
+26,RPG-Encoder,LuoRPGEncoder2026,,Amal Tarifa,L8,N4,P3,Agentic search-then-zoom over a dual-view graph.
+27,RepoSearcher,MaDeepSearch2025,,Amal Tarifa,L6,N4,P3,Think-tool-context exploration driven by the LLM.
+28,CoCoMIC,DingCoCoMIC2024,,Amal Tarifa,L1,N2,P1,Fixed import-based two-hop graph traversal.
+29,SpecRover,RuanSpecRover2025,,Amal Tarifa,L10,N4,P3,Agent iteratively retrieves specifications and reviews patches.
+30,MGS3,LiMGS32025,,Amal Tarifa,L1,N1,P1,Offline embeddings and one-shot query retrieval.

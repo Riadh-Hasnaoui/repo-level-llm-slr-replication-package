@@ -1,0 +1,7 @@
+metric,value
+N_studies,130
+P_o,0.938462
+P_e,0.646982
+cohen_kappa_bands_E1_E4,0.825679
+kappa_2dp,0.83
+landis_koch_1977,almost perfect

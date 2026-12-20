@@ -1,0 +1,5 @@
+view,both,d3_only,p_only,neither
+Coder A (D3 and P by A),11,0,1,18
+Coder B (D3 and P by B),11,0,1,18
+"Cross: D3 by A, P by B",11,0,1,18
+Whole corpus (table),22,0,13,95
