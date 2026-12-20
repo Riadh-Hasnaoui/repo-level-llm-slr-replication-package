@@ -1,0 +1,131 @@
+System,CitationKey,D1,D2,D3,D4,T,P,G,TC,M,VenueYear,VenueEvidence
+A^3-CodGen,LiaoA3CodGen2024,L7,O1,N7,I1,T1,P1,G2,TC1,M2,2024,A. Peer-reviewed venue evidenced
+Abtahi et al.,Abtahi2025,L3,O4,N3,I1,T8,P2,G1,TC2,M2,2025,A. Peer-reviewed venue evidenced
+AGENTFL,QinAgentFL2025,L10,O13,N16,I12,T26,P3,G3,TC2,M3,2024,B. Preprint-version record
+Agentless,XiaDemystify2025,L12,O15,N18,I1,T2,P4,G3,TC0,M2,2025,A. Peer-reviewed venue evidenced
+AlignCoder,JiangAlignCoder2025,L6,O6,N7,I1,T1,P4,G1,TC1,M2,2025,A. Peer-reviewed venue evidenced
+AllianceCoder,GuRetrievalStudy2025,L4,O1,N6,I1,T1,P1,G1,TC1,M2,2026,A. Peer-reviewed venue evidenced
+AlphaTrans,Ibrahimzada2025,L6,O5,N5,I1,T5,P2,G1,TC1,M2,2025,A. Peer-reviewed venue evidenced
+APIKB,Deng2025,L4,O6,N3,I1,T1,P2,G3,TC2,M2,2025,A. Peer-reviewed venue evidenced
+ArtifactSync,AlorArtifactSync2026,L6,O4,N4,I1,T22,P3,G3,TC2,M0,2026,A. Peer-reviewed venue evidenced
+ASAP,AhmedSemantic2024,L6,O2,N1,I1,T7,P1,G1,TC1,M2,2024,A. Peer-reviewed venue evidenced
+AskGraph,YangAskGraph2025,L2,O3,N1,I1,T4,P1,G1,TC0,M2,2025,A. Peer-reviewed venue evidenced
+Athena,YanImpact2024,L6,O9,N1,I9,T15,P1,G1,TC1,M2,2024,A. Peer-reviewed venue evidenced
+AutoCodeRover,ZhangAutoCodeRover2024,L12,O4,N4,I2,T2,P3,G1,TC1,M3,2024,A. Peer-reviewed venue evidenced
+CATCODER,PanCATCODER2025,L6,O5,N2,I1,T1,P1,G1,TC1,M2,2026,A. Peer-reviewed venue evidenced
+CECoder,He2025,L1,O2,N3,I1,T3,P2,G1,TC0,M2,2025,A. Peer-reviewed venue evidenced
+CGM,TaoCGM2025,L6,O9,N13,I8,T2,P4,G3,TC2,M2,2025,A. Peer-reviewed venue evidenced
+ChatUniTest,ChenChatUniTest2024,L12,O5,N5,I11,T6,P2,G1,TC1,M3,2024,A. Peer-reviewed venue evidenced
+CITYWALK,ZhangCITYWALK2025,L13,O6,N16,I13,T6,P4,G1,TC0,M3,2026,A. Peer-reviewed venue evidenced
+CoCoMIC,DingCoCoMIC2024,L1,O3,N2,I4,T1,P1,G2,TC0,M2,2024,A. Peer-reviewed venue evidenced
+COCOGEN,Bi2024,L1,O5,N3,I2,T1,P2,G1,TC1,M3,2024,A. Peer-reviewed venue evidenced
+CODEAGENT,ZhangCodeAgent2024,L10,O2,N16,I2,T21,P3,G3,TC0,M3,2024,A. Peer-reviewed venue evidenced
+CodeBERT,Feng2020,L1,O1,N1,I3,T7,P1,G1,TC1,M2,2020,A. Peer-reviewed venue evidenced
+CodeBridge,LiangZeroShot2025,L7,O1,N9,I1,T7,P1,G3,TC1,M2,2025,A. Peer-reviewed venue evidenced
+CODEMEM,WangCodeMEM2026,L10,O6,N5,I12,T21,P3,G3,TC2,M3,2026,A. Peer-reviewed venue evidenced
+CodePlan,BairiCodePlan2024,L12,O5,N5,I10,T5,P2,G3,TC2,M3,2024,A. Peer-reviewed venue evidenced
+CodeRAG,ZhangCodeRAG2025,L6,O6,N11,I1,T1,P1,G1,TC0,M2,2025,A. Peer-reviewed venue evidenced
+CodeS,ZanCodeS2025,L6,O4,N6,I11,T17,P4,G2,TC0,M2,2026,A. Peer-reviewed venue evidenced
+CodeSearch,ChenCodeSearch2024,L1,O6,N1,I1,T1,P1,G1,TC1,M2,2024,A. Peer-reviewed venue evidenced
+CODEXGRAPH,LiuCodexGraph2025,L6,O3,N4,I2,T10,P3,G1,TC2,M3,2025,A. Peer-reviewed venue evidenced
+COLA,LiCOLA2025,L2,O5,N2,I1,T1,P1,G1,TC0,M2,2025,A. Peer-reviewed venue evidenced
+CONAN,LiCodingAssistant2025,L7,O1,N1,I7,T10,P1,G1,TC0,M2,2025,A. Peer-reviewed venue evidenced
+ContextEng,Mohsenimofidi2026,L10,O11,N4,I2,T20,P3,G2,TC2,M3,2026,A. Peer-reviewed venue evidenced
+COSIL,JiangIssueGraph2025,L6,O4,N4,I2,T2,P3,G1,TC0,M3,2025,A. Peer-reviewed venue evidenced
+CosFL,QinFaultLoc2025,L10,O1,N16,I2,T13,P3,G2,TC2,M3,2026,A. Peer-reviewed venue evidenced
+CoSrch,XuCoSrch2025,L6,O1,N1,I1,T7,P1,G1,TC1,M2,2026,A. Peer-reviewed venue evidenced
+CoverUp,AltmayerCoverUp2025,L12,O4,N16,I2,T6,P3,G3,TC2,M3,2025,A. Peer-reviewed venue evidenced
+CrossLingualGraph,JiangCrossLingual2024,L6,O1,N1,I8,T12,P1,G1,TC1,M2,2024,A. Peer-reviewed venue evidenced
+DepTrans,FengCtoRust2026,L10,O9,N5,I6,T5,P2,G3,TC1,M2,2026,A. Peer-reviewed venue evidenced
+DEVLoRe,FengBugLoc2025,L5,O4,N5,I1,T2,P4,G3,TC0,M2,2026,A. Peer-reviewed venue evidenced
+Divide-Conquer,WangDivideConquer2025,L1,O14,N17,I11,T27,P4,G1,TC0,M0,2025,A. Peer-reviewed venue evidenced
+DRACO,ChengDataflow2024,L6,O3,N2,I1,T1,P1,G1,TC1,M2,2024,A. Peer-reviewed venue evidenced
+EasyLink,Huang2025,L1,O1,N1,I1,T9,P1,G2,TC0,M2,2026,A. Peer-reviewed venue evidenced
+EmpiricalRAG,YangEmpiricalRAG2025,L6,O6,N1,I8,T12,P1,G1,TC0,M2,2025,A. Peer-reviewed venue evidenced
+EnAgent,TianEnsemble2026,L12,O4,N4,I2,T2,P3,G1,TC2,M1,2026,A. Peer-reviewed venue evidenced
+FactSelect,ParasaramFact2025,L9,O4,N12,I1,T14,P1,G1,TC0,M2,2025,A. Peer-reviewed venue evidenced
+CoCoHaNeRe,Fan2025,L1,O1,N1,I3,T4,P1,G1,TC1,M2,2025,A. Peer-reviewed venue evidenced
+FASTCODER,ZhaoFastCoder2025,L1,O8,N10,I7,T1,P2,G1,TC0,M3,2025,A. Peer-reviewed venue evidenced
+FixDeps,FruntkeDeps2025,L12,O4,N4,I2,T14,P3,G1,TC2,M1,2025,A. Peer-reviewed venue evidenced
+FT2Ra,GuoFT2Ra2024,L1,O1,N1,I5,T1,P2,G1,TC1,M2,2024,A. Peer-reviewed venue evidenced
+Gmerge,ZhangMerge2022,L11,O11,N13,I1,T19,P1,G1,TC2,M2,2022,A. Peer-reviewed venue evidenced
+GRACE,WangGRACE2025,L6,O10,N9,I1,T1,P1,G1,TC1,M2,2025,B. Preprint-version record
+GRACG,Fedorov2025,L6,O9,N1,I1,T1,P1,G1,TC1,M2,2025,A. Peer-reviewed venue evidenced
+GraphCodeBERT,GuoGraphCodeBERT2021,L8,O1,N1,I8,T10,P1,G1,TC0,M2,2021,A. Peer-reviewed venue evidenced
+GraphCoder,LiuGraphCoder2024,L6,O5,N11,I1,T1,P1,G1,TC1,M2,2024,A. Peer-reviewed venue evidenced
+HCP,ZhangHCP2025,L2,O5,N2,I1,T1,P1,G1,TC0,M2,2025,A. Peer-reviewed venue evidenced
+HierSumm,Dhulshette2025,L7,O12,N2,I1,T7,P1,G2,TC0,M2,2025,A. Peer-reviewed venue evidenced
+Hostnik et al.,Hostnik2025,L1,O1,N1,I7,T1,P1,G1,TC1,M2,2025,A. Peer-reviewed venue evidenced
+HYBRID-GYM,XieHybridGym2026,L10,O4,N4,I2,T23,P3,G1,TC2,M1,2026,A. Peer-reviewed venue evidenced
+Hydra,LeAnh2026,L6,O5,N11,I1,T3,P1,G1,TC0,M2,2026,A. Peer-reviewed venue evidenced
+HyRACC,LiHyRACC2025,L1,O2,N7,I5,T1,P4,G3,TC0,M2,2025,A. Peer-reviewed venue evidenced
+IDECoder,LiIDE2024,L13,O7,N5,I13,T1,P2,G2,TC3,M3,2024,A. Peer-reviewed venue evidenced
+InlineCoder,HuInline2026,L6,O2,N7,I1,T1,P4,G1,TC0,M2,2026,A. Peer-reviewed venue evidenced
+IRCoCo,LiBolunIRCoCo2024,L1,O4,N1,I3,T1,P1,G1,TC0,M1,2024,A. Peer-reviewed venue evidenced
+Issue2Test,NashidIssue2Test2026,L10,O4,N16,I13,T24,P2,G3,TC0,M3,2026,A. Peer-reviewed venue evidenced
+Kept,LiYueBugLoc2025,L6,O3,N2,I8,T13,P1,G1,TC1,M2,2025,A. Peer-reviewed venue evidenced
+KG-CodeGen,Athale2025,L8,O9,N11,I1,T1,P1,G3,TC1,M2,2025,A. Peer-reviewed venue evidenced
+KG-QA,AbeduKG2026,L1,O3,N1,I1,T4,P1,G1,TC1,M2,2026,A. Peer-reviewed venue evidenced
+KTester,LiKTester2026,L12,O5,N5,I12,T6,P2,G1,TC3,M2,2026,A. Peer-reviewed venue evidenced
+LingmaAgent,MaLingma2025,L8,O10,N14,I2,T2,P3,G3,TC0,M3,2025,A. Peer-reviewed venue evidenced
+LiSSA,Fuchss2025,L1,O1,N1,I1,T9,P1,G1,TC0,M2,2025,A. Peer-reviewed venue evidenced
+LOCALIZEAGENT,Batole2025,L10,O4,N6,I1,T13,P4,G2,TC0,M2,2025,A. Peer-reviewed venue evidenced
+LocAgent,ChenLocAgent2025,L6,O5,N4,I6,T13,P3,G3,TC0,M3,2025,A. Peer-reviewed venue evidenced
+LongCodeZip,ShiLongCodeZip2025,L1,O4,N15,I1,T10,P1,G1,TC0,M2,2025,A. Peer-reviewed venue evidenced
+LongCoder,GuoLongCoder2023,L1,O4,N2,I1,T1,P1,G1,TC0,M2,2023,A. Peer-reviewed venue evidenced
+LSPRAG,GoLSPRAG2025,L5,O7,N5,I1,T6,P2,G1,TC3,M2,2026,A. Peer-reviewed venue evidenced
+Makharev et al.,MakharevSumm2025,L8,O1,N1,I1,T7,P1,G1,TC1,M2,2025,A. Peer-reviewed venue evidenced
+MetaGPT,HongMetaGPT2023,L10,O13,N5,I12,T17,P2,G3,TC2,M3,2024,A. Peer-reviewed venue evidenced
+MGS3,LiMGS32025,L1,O1,N1,I3,T7,P1,G3,TC0,M2,2025,A. Peer-reviewed venue evidenced
+MicroLoc,Oskooei2025,L7,O12,N15,I1,T13,P4,G2,TC2,M2,2026,A. Peer-reviewed venue evidenced
+Nemotron-CORTEXA,Sohrabizadeh2025,L2,O5,N4,I2,T2,P3,G3,TC1,M3,2025,A. Peer-reviewed venue evidenced
+OPENHANDS,WangOpenHands2025,L10,O4,N4,I2,T2,P3,G1,TC3,M1,2025,A. Peer-reviewed venue evidenced
+OrcaLoca,YuOrcaLoca2025,L12,O3,N16,I2,T2,P3,G3,TC2,M3,2025,A. Peer-reviewed venue evidenced
+Oxidizer,ZhangScalableTrans2025,L12,O5,N5,I1,T5,P2,G3,TC0,M2,2025,A. Peer-reviewed venue evidenced
+PATCH,ZhangPATCH2025,L8,O2,N11,I13,T14,P4,G3,TC0,M3,2025,A. Peer-reviewed venue evidenced
+ProCC,TanMultiRAG2025,L7,O1,N10,I1,T1,P1,G1,TC1,M2,2025,A. Peer-reviewed venue evidenced
+Prometheus,PanPrometheus2026,L6,O3,N13,I12,T20,P3,G1,TC3,M3,2026,B. Preprint-version record
+PyCraft,DilharaFusion2024,L12,O11,N5,I2,T5,P2,G1,TC0,M3,2024,A. Peer-reviewed venue evidenced
+RAGvsFT,WangRAGvsFT2025,L6,O6,N11,I6,T1,P1,G1,TC0,M2,2025,A. Peer-reviewed venue evidenced
+Rahman et al.,Rahman2025,L1,O6,N2,I1,T1,P1,G1,TC1,M3,2025,A. Peer-reviewed venue evidenced
+RAP-Gen,WangRAPGen2023,L11,O6,N1,I11,T14,P1,G1,TC1,M2,2023,A. Peer-reviewed venue evidenced
+ReACC,LuReACC2022,L6,O6,N1,I1,T1,P1,G1,TC1,M2,2022,A. Peer-reviewed venue evidenced
+RefAgent,OueslatiRefAgent2026,L10,O4,N16,I13,T25,P3,G3,TC2,M3,2026,A. Peer-reviewed venue evidenced
+RefTest,ZhangRefTest2025,L10,O16,N5,I13,T6,P2,G3,TC2,M3,2025,A. Peer-reviewed venue evidenced
+RepairAgent,Bouzenia2025,L10,O4,N4,I2,T14,P3,G3,TC2,M3,2025,A. Peer-reviewed venue evidenced
+RepoChat,AbeduRepoChat2025,L1,O3,N1,I1,T4,P1,G1,TC1,M3,2025,A. Peer-reviewed venue evidenced
+RepoCoder,ZhangRepoCoder2023,L1,O6,N3,I1,T1,P2,G1,TC0,M2,2023,A. Peer-reviewed venue evidenced
+REPOEXEC,Hai2025,L5,O5,N5,I6,T1,P2,G3,TC1,M3,2025,A. Peer-reviewed venue evidenced
+Repoformer,WuRepoformer2024,L1,O2,N10,I1,T1,P1,G1,TC0,M2,2024,A. Peer-reviewed venue evidenced
+RepoGenix,LiangRepoGenix2024,L6,O5,N2,I1,T1,P1,G1,TC0,M2,2024,A. Peer-reviewed venue evidenced
+RepoGraph,OuyangRepoGraph2025,L6,O3,N5,I1,T2,P5,G3,TC1,M3,2025,A. Peer-reviewed venue evidenced
+REPOHYPER,PhanRepoHyper2025,L6,O3,N13,I1,T1,P1,G1,TC0,M2,2025,A. Peer-reviewed venue evidenced
+RepoScope,LiuRepoScope2025,L6,O9,N11,I1,T1,P1,G1,TC1,M2,2026,A. Peer-reviewed venue evidenced
+RepoSearcher,MaDeepSearch2025,L6,O4,N4,I6,T2,P3,G1,TC0,M1,2025,B. Preprint-version record
+RETE,ParasaramRete2023,L6,O10,N2,I6,T14,P2,G2,TC1,M3,2023,A. Peer-reviewed venue evidenced
+RevMate,Olewicki2026,L7,O1,N7,I2,T11,P4,G1,TC0,M3,2026,A. Peer-reviewed venue evidenced
+RLCoder,WangRLCoder2025,L6,O5,N10,I1,T1,P1,G1,TC1,M2,2025,A. Peer-reviewed venue evidenced
+RLPG,Shrivastava2023,L1,O4,N1,I1,T1,P1,G1,TC1,M2,2023,A. Peer-reviewed venue evidenced
+RPG,LuoRPG2026,L10,O10,N4,I10,T17,P3,G3,TC3,M3,2026,A. Peer-reviewed venue evidenced
+RPG-Encoder,LuoRPGEncoder2026,L8,O10,N4,I2,T16,P3,G3,TC2,M3,2026,A. Peer-reviewed venue evidenced
+RRG,GaoRAG2024,L1,O6,N1,I1,T1,P1,G2,TC1,M2,2024,A. Peer-reviewed venue evidenced
+SAINT,PanSAINT2025,L10,O10,N4,I2,T6,P3,G3,TC1,M3,2026,A. Peer-reviewed venue evidenced
+SECRET,GuSECRET2025,L6,O8,N1,I1,T7,P1,G1,TC0,M2,2025,A. Peer-reviewed venue evidenced
+Sedov et al.,Sedov2025,L7,O1,N7,I1,T1,P1,G3,TC1,M2,2025,A. Peer-reviewed venue evidenced
+Shen et al.,Shen2025,L7,O6,N9,I1,T1,P1,G1,TC1,M2,2025,A. Peer-reviewed venue evidenced
+SpareCodeSearch,Nguyen2025,L1,O2,N8,I1,T1,P1,G1,TC2,M2,2025,A. Peer-reviewed venue evidenced
+SpecRover,RuanSpecRover2025,L10,O5,N4,I2,T2,P3,G3,TC0,M3,2025,A. Peer-reviewed venue evidenced
+SWE-agent,YangSWEAgent2024,L14,O4,N4,I2,T2,P3,G3,TC3,M1,2024,A. Peer-reviewed venue evidenced
+SWE-Debate,LiSWEDebate2025,L12,O5,N16,I10,T2,P3,G1,TC2,M3,2026,A. Peer-reviewed venue evidenced
+SWE-Exp,ChenSWEExp2025,L10,O6,N4,I2,T2,P3,G2,TC1,M3,2025,B. Preprint-version record
+SWE-GPT,MaSWEGPT2025,L13,O4,N16,I6,T2,P3,G3,TC2,M3,2025,A. Peer-reviewed venue evidenced
+SWE-Gym,PanSWEGym2025,L14,O4,N16,I6,T2,P3,G1,TC2,M1,2025,A. Peer-reviewed venue evidenced
+SWE-Pruner,WangSWEPruner2026,L1,O4,N4,I2,T2,P3,G1,TC0,M1,2026,B. Preprint-version record
+SWE-RL,WeiSWERL2025,L1,O11,N17,I11,T2,P4,G1,TC1,M3,2025,A. Peer-reviewed venue evidenced
+SWE-Search,AntoniadesSearch2024,L10,O11,N14,I2,T2,P3,G1,TC2,M3,2025,A. Peer-reviewed venue evidenced
+ToolGen,WangAutoComplete2025,L8,O4,N3,I6,T1,P2,G1,TC1,M3,2025,A. Peer-reviewed venue evidenced
+TRACE,TuTrace2025,L6,O3,N4,I1,T18,P3,G3,TC1,M2,2025,A. Peer-reviewed venue evidenced
+UniXcoder,GuoUniXcoder2022,L1,O1,N1,I3,T1,P1,G1,TC1,M2,2022,A. Peer-reviewed venue evidenced
+USEagent,Applis2025,L12,O6,N4,I12,T23,P3,G1,TC2,M3,2026,A. Peer-reviewed venue evidenced
+WeChatRAG,YangWeChat2025,L1,O6,N9,I1,T1,P1,G1,TC0,M2,2025,A. Peer-reviewed venue evidenced
+Yusuf et al.,Yusuf2025,L1,O2,N1,I1,T1,P1,G1,TC0,M2,2025,A. Peer-reviewed venue evidenced
