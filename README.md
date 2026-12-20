@@ -2,7 +2,7 @@
 
 **Repository-Level Code Representation for LLM-Based Software Engineering: A Systematic Literature Review and Design-Space Analysis**
 
-Persistent identifier: https://doi.org/10.5281/zenodo.20974180
+Persistent identifier: https://doi.org/10.5281/zenodo.25464588
 
 This deposit contains the data and replication materials for a systematic literature review of **130 primary studies** (2020–2026). It lets an independent reader reconstruct every quantitative result reported in the article directly from the deposited study-level classification.
 
